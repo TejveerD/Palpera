@@ -7,6 +7,9 @@ redesign specs (palpera-fluted-redesign.md and related), and docs/HANDOFF.md on 
 `fluted-wip` branch. Those describe the shelved consumer pod and fluted-glass site
 and are kept for reference only.
 
+The full plan of record is [docs/INDUSTRIAL-PLAN.md](docs/INDUSTRIAL-PLAN.md):
+decisions, sensors, requirements, constraints, risks, next steps and the bench kit.
+
 ## Palpera: current direction (decided 28 Nov 2026)
 
 - Palpera is now an industrial fatigue-safety product sold to employers, not a consumer
